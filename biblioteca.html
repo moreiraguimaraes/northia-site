@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Biblioteca de skills e pedidos para advogados | north.ia</title><meta name="description" content="Skills, modelos e pedidos prontos de IA para advogados, gratuitos para baixar, copiar e adaptar ao escritório."><meta name="theme-color" content="#0F2B35"><link rel="canonical" href="https://northia.app.br/biblioteca.html"><meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="north.ia"><meta property="og:title" content="Biblioteca de skills e pedidos para advogados | north.ia"><meta property="og:description" content="Skills, modelos e pedidos prontos de IA para advogados, gratuitos para baixar, copiar e adaptar ao escritório."><meta property="og:url" content="https://northia.app.br/biblioteca.html"><meta property="og:image" content="https://northia.app.br/capa.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="icone.svg" type="image/svg+xml"><link rel="preload" href="fontes/manrope600.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="estilo.css"></head><body>
+<a class="pula" href="#c">Ir para o conteúdo</a><header><div class="in"><a class="logo" href="index.html" aria-label="north.ia, início"><svg viewBox="12 12 76 76" aria-hidden="true"><path fill="#C1703C" fill-rule="evenodd" d="M12 12 H64 L88 36 V88 H12 Z M71 29 L57 57 L29 71 L43 43 Z"/></svg><span>north<b>.ia</b></span></a><nav aria-label="Principal"><a href="curso-in-company.html">Curso in company</a><a href="index.html#metodo">Método</a><a href="biblioteca.html" aria-current=page>Biblioteca</a><a href="index.html#quem">Quem conduz</a><a href="alunos/index.html">Área do aluno</a></nav></div></header><main id="c"><section class="band pet"><div class="in dois"><h1>Biblioteca aberta para a sua banca</h1><p style="font-size:19px;color:#D5DFE2">Copie, baixe e adapte. Teste sempre com um caso fictício antes de usar no trabalho, e nunca cole dado que identifique o cliente.</p></div></section>
+<section class="band"><div class="in"><h2 class="sobe" style="margin-bottom:36px">Pedidos prontos para copiar</h2><div class="ped sobe"><div><h3>Conferir a jornada</h3><p>Trabalhista. Cruza inicial, cartões e holerites.</p><button class="bt" data-copia="p0">Copiar o pedido</button></div><pre id="p0">Contexto: seguem a inicial, os cartões de ponto e os holerites do período.
+Papel: você é advogado trabalhista sênior e revisa a prova da jornada.
+Molde: tabela por mês, com jornada alegada, jornada registrada, horas pagas e divergência.
+Critério: use só os documentos. Cartão ausente ou ilegível vira &quot;não informado&quot;. Não calcule verbas nem cite julgado.</pre></div><div class="ped sobe"><div><h3>Estruturar o auxílio-acidente</h3><p>Previdenciário. Separa o provado do que falta provar.</p><button class="bt" data-copia="p1">Copiar o pedido</button></div><pre id="p1">Contexto: seguem CNIS, laudos, CAT, decisão do INSS e perícia administrativa.
+Papel: você é advogado previdenciarista, com foco exclusivo em auxílio-acidente.
+Molde: quatro partes: fatos provados com a folha, tese central, pontos fracos e provas que faltam.
+Critério: nada sem apoio no material. O que não estiver provado entra como ponto a levantar, nunca como fato.</pre></div><div class="ped sobe"><div><h3>Derrubar a própria tese</h3><p>Qualquer área. Mostra o ataque antes que ele venha.</p><button class="bt" data-copia="p2">Copiar o pedido</button></div><pre id="p2">Você é o advogado da parte contrária. Leia a minha tese e derrube em cinco pontos, do mais forte ao mais fraco. Para cada um, diga qual documento ou depoimento você usaria. Não invente prova: se faltar, escreva &quot;a buscar&quot;.</pre></div><div class="ped sobe"><div><h3>Achar contradições na audiência</h3><p>Para usar com a transcrição, conferindo no áudio.</p><button class="bt" data-copia="p3">Copiar o pedido</button></div><pre id="p3">Contexto: segue a transcrição da audiência, com minuto e locutor, e a inicial.
+Papel: você é advogado trabalhista e prepara as razões finais.
+Molde: tabela com tema, o que disse cada depoente, minuto, documento relacionado e contradição.
+Critério: transcreva a pergunta junto com a resposta. Trecho incerto vira [inaudível]. Não corrija o depoente nem conclua por ele.</pre></div><div class="ped sobe"><div><h3>Instruções para o projeto da banca</h3><p>Cole nas instruções do projeto e adapte.</p><button class="bt" data-copia="p4">Copiar o pedido</button></div><pre id="p4">1. Leia os arquivos do projeto antes de responder.
+2. Mantenha o mesmo nome para cada parte do começo ao fim.
+3. Toda citação sai marcada [CONFERIR] até eu confirmar a fonte.
+4. O que não estiver no material sai como &quot;não informado&quot;.
+5. Não prometa resultado e não use adjetivo sobre a parte contrária.</pre></div></div></section>
+<section class="band papel"><div class="in"><h2 class="sobe">Skills para instalar</h2><p style="margin-top:18px">Skill é um passo a passo que a IA repete sempre do mesmo jeito.</p><div class="bib"><article class="sobe"><h3>Conferir a peça</h3><p>Lista leis, julgados, datas, valores e pedidos que precisam ser checados antes do protocolo.</p><p class="nota">Use com a minuta pronta e os documentos do caso em mãos.</p><div class="acoes"><a class="bt" data-baixa href="baixar/conferir-peca.skill" download>Baixar a skill</a><button class="bt v" data-copia="t-conferir-peca">Copiar o texto</button></div><details><summary>Ver o passo a passo</summary><pre id="t-conferir-peca">---
+name: conferir-peca
+description: Monta a lista de conferência de uma peça antes do protocolo, com citações, fatos, valores e pedidos. Use quando pedirem para conferir, revisar ou checar uma peça ou minuta.
+---
+
+# Conferir a peça
+
+## Antes
+Peça a minuta e os documentos do caso. Sem os documentos, avise que os fatos não puderam ser conferidos.
+
+## Passos
+1. Liste toda lei, súmula e julgado citado.
+2. Compare datas, nomes e valores da peça com os documentos.
+3. Veja se cada pedido tem fato e fundamento no texto, e se cada tese virou pedido.
+4. Procure restos de conversa, campos vazios e a marca [CONFERIR].
+
+## Formato
+Tabela com: trecho da peça, onde está a fonte, situação e o que fazer.
+Situação só pode ser: confere, diverge ou abrir a fonte.
+Termine com os três problemas mais graves.
+
+## Nunca
+- Marcar uma citação como conferida sem ter lido o inteiro teor na conversa. Use &quot;abrir a fonte&quot;.
+- Criar ou trocar julgado por conta própria.
+- Dizer que a peça está pronta para protocolo. Quem decide é o advogado.
+- Reescrever a peça sem que peçam.
+</pre></details></article><article class="sobe"><h3>Atualizar a ficha do caso</h3><p>Transforma o trabalho do dia em uma anotação curta, para o colega continuar de onde você parou.</p><p class="nota">Use no fim do trabalho, junto com a ficha do caso.</p><div class="acoes"><a class="bt" data-baixa href="baixar/atualizar-ficha-do-caso.skill" download>Baixar a skill</a><button class="bt v" data-copia="t-atualizar-ficha-do-caso">Copiar o texto</button></div><details><summary>Ver o passo a passo</summary><pre id="t-atualizar-ficha-do-caso">---
+name: atualizar-ficha-do-caso
+description: Transforma o trabalho feito na conversa em anotação curta para o diário da ficha do caso. Use quando pedirem para atualizar a ficha, registrar o que foi decidido ou passar o caso para um colega.
+---
+
+# Atualizar a ficha do caso
+
+## Antes
+Leia a ficha do caso, se estiver no projeto ou anexada. Pergunte o nome de quem está trabalhando, se não souber.
+
+## Passos
+1. Separe o que é novo nesta conversa: fato, prova, decisão e próximo passo.
+2. Descarte o que já está na ficha.
+3. Aponte qualquer contradição entre a conversa e a ficha.
+4. Entregue o texto pronto para colar.
+
+## Formato
+**Data | Nome**
+Até cinco linhas: o que foi feito, o que foi decidido, o que falta e quem faz.
+
+Depois, só se houver: **Mudar também na ficha**, com o campo e o texto novo.
+
+## Nunca
+- Registrar sugestão da IA como decisão da equipe. Sugestão não aprovada sai como &quot;a decidir&quot;.
+- Calcular ou afirmar prazo fatal. Escreva &quot;conferir no sistema de prazos&quot;.
+- Completar informação que falta. Escreva &quot;não informado&quot;.
+- Incluir CPF, NIT, endereço ou dado de saúde que a anotação não precise.
+</pre></details></article></div><p class="nota" style="margin-top:28px">No Claude para computador, a instalação fica em Plugins, Adicionar, Enviar plugin.</p>
+<div class="mais"><div><h3>Modelo de skill</h3><p>Documento em branco para escrever o passo a passo da sua banca.</p><a data-baixa href="baixar/modelo-de-skill.docx" download>Baixar em Word</a></div><div><h3>Ficha do caso</h3><p>Uma ficha por processo, com fatos, tese, provas, próximo passo e diário.</p><a data-baixa href="baixar/ficha-do-caso.docx" download>Baixar em Word</a></div></div></div></section>
+<section class="band cob"><div class="in"><h2>A conferência continua sendo de quem assina</h2><div class="acoes"><a class="bt" href="curso-in-company.html">Aprender o método com a equipe</a></div></div></section></main><footer><div class="in"><a class="logo" href="index.html" aria-label="north.ia, início"><svg viewBox="12 12 76 76" aria-hidden="true"><path fill="#C1703C" fill-rule="evenodd" d="M12 12 H64 L88 36 V88 H12 Z M71 29 L57 57 L29 71 L43 43 Z"/></svg><span>north<b>.ia</b></span></a><p>IA para advogados e empreendedores da advocacia.<br>Porto Velho, Rondônia, e online.</p><p>WhatsApp <a href="https://wa.me/5569981728366?text=Ol%C3%A1%2C%20Aline%21%20Vi%20o%20site%20da%20north.ia%20e%20quero%20conversar%20sobre%20uma%20turma.">(69) 98172-8366</a><br><a href="alunos/index.html">Área do aluno</a><br>Este site não usa cookies.</p></div></footer><script src="site.js"></script>
+</body></html>
